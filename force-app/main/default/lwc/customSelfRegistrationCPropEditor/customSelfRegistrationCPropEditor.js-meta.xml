@@ -27,8 +27,9 @@
                     &quot;registerButtonAwaitingCodeMessage&quot;:&quot;Submit Verification Code&quot;,
                     &quot;portalErrorSendVerificationCode&quot;:&quot;There was a problem sending a verification code. Please try again later or contact us for further assistance.&quot;,
                     &quot;failedCodeVerificationMessage&quot;:&quot;There was a problem validating the verification code. Please check and try again, or contact us for further assistance.&quot;,
-                    &quot;passwordlessMethod&quot;:&quot;Email&quot; 
+                    &quot;passwordlessMethod&quot;:&quot;Email&quot;,
+                    &quot;customQuery&quot;:&quot;&quot;
                 }" />
-        </targetConfig> 
+        </targetConfig>
     </targetConfigs>
 </LightningComponentBundle>
